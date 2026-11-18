@@ -1,85 +1,200 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-    * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-    }
+/* Body */
+body {
+    background-color: #000000;
+    font-family: Arial, sans-serif;
+    color: white;
+}
 
-    /* Body */
-    body {
-        background-color: #000000;
-        font-family: Arial, sans-serif;
-        color: white;
-    }
+/* Main Container */
+.chat-container {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
 
-    /* Main Container */
-    .chat-container {
-        display: flex;
-        width: 100%;
-        height: 100vh;
-    }
+/* Sidebar */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background-color: #111111;
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #252525;
+}
 
-    /* Sidebar */
-    .sidebar {
-        width: 260px;
-        height: 100vh;
-        background-color: #111111;
-        padding: 25px 20px;
-        display: flex;
-        flex-direction: column;
-        border-right: 1px solid #252525;
-    }
+/* Logo */
+.logo h2 {
+    font-size: 23px;
+    color: white;
+    margin-bottom: 30px;
+}
 
-    /* Logo */
-    .logo h2 {
-        font-size: 23px;
-        color: white;
-        margin-bottom: 30px;
-    }
+/* New Chat Button */
+.new-chat {
+    width: 100%;
+    padding: 13px;
+    background-color: #222222;
+    color: white;
+    border: 1px solid #333333;
+    border-radius: 10px;
+    font-size: 15px;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.3s;
+}
 
-    /* New Chat Button */
-    .new-chat {
-        width: 100%;
-        padding: 13px;
-        background-color: #222222;
-        color: white;
-        border: 1px solid #333333;
-        border-radius: 10px;
-        font-size: 15px;
-        text-align: left;
-        cursor: pointer;
-        transition: 0.3s;
-    }
+/* mouse eka btn eka udta arn yanakota background eka wenas wenwa... */
+.new-chat:hover {
+    background-color: #333333;
+}
 
-    /* mouse eka btn eka udta arn yanakota background eka wenas wenwa... */
-    .new-chat:hover {
-        background-color: #333333;
-    }
+/* Chat History */
+.history {
+    margin-top: 35px;
+}
 
-    /* Chat History */
-    .history {
-        margin-top: 35px;
-    }
+.history h3 {
+    font-size: 13px;
+    color: #888888;
+    font-weight: normal;
+}
 
-    .history h3 {
-        font-size: 13px;
-        color: #888888;
-        font-weight: normal;
-    }
+/* Settings */
+.sidebar-bottom {
+    margin-top: auto;
+}
 
-    /* Settings */
-    .sidebar-bottom {
-        margin-top: auto;
-    }
+.sidebar-bottom button {
+    width: 100%;
+    padding: 13px;
+    background-color: transparent;
+    color: white;
+    border: none;
+    border-top: 1px solid #333333;
+    text-align: left;
+    font-size: 14px;
+    cursor: pointer;
+}
 
-    .sidebar-bottom button {
-        width: 100%;
-        padding: 13px;
-        background-color: transparent;
-        color: white;
-        border: none;
-        border-top: 1px solid #333333;
-        text-align: left;
-        font-size: 14px;
-        cursor: pointer;
-    }
+/* Main Chat */
+.main-chat {
+    flex: 1;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #000000;
+}
+
+/* Top Header */
+.top-header {
+    width: 100%;
+    height: 70px;
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #222222;
+}
+
+.top-header h3 {
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+/* Chat Area */
+.chat-area {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Welcome Message */
+.welcome {
+    text-align: center;
+}
+
+.welcome h1 {
+    color: #ffffff;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    color: #888888;
+    font-size: 15px;
+}
+
+
+/* Input Container */
+.input-container {
+    width: 100%;
+    padding: 20px 30px 10px;
+}
+
+/* Input Area */
+.input-area {
+    max-width: 750px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    background-color: #1A1A1A;
+    border: 1px solid #333333;
+    border-radius: 25px;
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+
+/* Input Focus */
+.input-area:focus-within {
+    border-color: #666666;
+}
+
+/* Text Input */
+.input-area input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 15px;
+    padding: 12px;
+}
+
+/* Placeholder */
+.input-area input::placeholder {
+    color: #777777;
+}
+
+/* Send Button */
+.input-area button {
+    width: 42px;
+    height: 42px;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button Hover */
+.input-area button:hover {
+    background-color: #cccccc;
+}
+
+/* Footer Text */
+.footer-text {
+    text-align: center;
+    color: #666666;
+    font-size: 11px;
+    margin-top: 12px;
+}
