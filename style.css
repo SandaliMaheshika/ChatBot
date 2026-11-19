@@ -198,3 +198,17 @@ body {
     font-size: 11px;
     margin-top: 12px;
 }
+
+/* User Message */
+.user-message {
+    max-width: 70%;
+    width: fit-content;
+    background-color: #252525;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 15px;
+    margin: 10px 20px 10px auto;
+    font-size: 15px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}

@@ -1,8 +1,8 @@
 // html elements gannwa...
 const userinput = document.getElementById("userInput");
 const sendBtn = document.getElementById("sendBtn");
-const chatArea = document.getElementById(".chat-area");
-const welcome = document.getElementById(".welcome");
+const chatArea = document.querySelector(".chat-area");
+const welcome = document.querySelector(".welcome");
 
 //send message...
 function sendMessage(){
@@ -29,3 +29,17 @@ function sendMessage(){
     userinput.value = "";
 
 }
+
+
+// Send Button Click karnwa...
+sendBtn.addEventListener("click", sendMessage);
+
+
+// Enter Key eken click wenwa...
+userinput.addEventListener("keydown", function(event){
+
+    if(event.key === "Enter"){
+        sendMessage();
+    }
+
+});
