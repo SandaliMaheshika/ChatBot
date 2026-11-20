@@ -20,7 +20,7 @@ body {
 
 /* Sidebar */
 .sidebar {
-    width: 260px;
+    width: 360px;
     height: 100vh;
     background-color: #111111;
     padding: 25px 20px;
@@ -295,4 +295,48 @@ body {
 
 .chat-area::-webkit-scrollbar {
     display: none;
+}
+
+/* Recent Chats Container */
+#chatHistoryList {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    margin-top: 15px;
+    width: 100%;
+}
+
+/* History Item */
+.history-item {
+    width: 100%;
+    padding: 12px 15px;
+
+    background: transparent;
+    color: #c7c7c7;
+
+    border: none;
+    border-radius: 9px;
+
+    text-align: left;
+    font-size: 14px;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Hover Effect */
+.history-item:hover {
+    background: #292929;
+    color: #ffffff;
+}
+
+/* Active Chat */
+.history-item.active {
+    background: #303030;
+    color: #ffffff;
 }
