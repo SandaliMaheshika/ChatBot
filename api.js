@@ -1,5 +1,5 @@
 // Gemini API Key
-const API_KEY = "YOUR_GEMINI_API_KEY";
+const API_KEY = "";
 
 // Gemini API URL
 const API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent";// AI response eka ganna function eka

@@ -211,20 +211,88 @@ body {
     padding: 12px 18px;
     border-radius: 15px;
     margin: 10px 20px 10px auto;
-    font-size: 15px;
+    font-size: 18px;
     line-height: 1.5;
     overflow-wrap: anywhere;
 }
 
-/* AI Message */
+/* AI Response Design */
 .ai-message {
-    background-color: #2b2b2b;
-    color: white;
-    padding: 12px 18px;
-    margin: 15px 0;
-    border-radius: 12px;
-    max-width: 75%;
-    width: fit-content;
-    line-height: 1.6;
-    font-size: 15px;
+    background: transparent;
+    color: #ccc9c9;
+
+    width: 100%;
+    max-width: 1000px;
+
+    margin: 25px 0;
+    padding: 20px 20px;
+
+    font-size: 18px;
+    line-height: 1.9;
+
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+}
+
+/* Main Heading */
+.ai-message h1 {
+    font-size: 30px;
+    margin: 28px 0 18px;
+    color: #ffffff;
+}
+
+/* Sub Headings */
+.ai-message h2 {
+    font-size: 25px;
+    margin: 25px 0 15px;
+    color: #ffffff;
+}
+
+.ai-message h3 {
+    font-size: 21px;
+    margin: 22px 0 12px;
+    color: #ffffff;
+}
+
+/* Paragraphs */
+.ai-message p {
+    margin: 16px 0;
+    line-height: 1.9;
+}
+
+/* Bold Text */
+.ai-message strong {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+/* Lists */
+.ai-message ul,
+.ai-message ol {
+    padding-left: 30px;
+    margin: 18px 0;
+}
+
+.ai-message li {
+    padding-left: 5px;
+    margin-bottom: 14px;
+    line-height: 1.8;
+}
+
+/* Horizontal Line */
+.ai-message hr {
+    border: none;
+    border-top: 1px solid #444;
+    margin: 25px 0;
+}
+
+/* Hide Chat Area Scrollbar */
+.chat-area {
+    overflow-y: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.chat-area::-webkit-scrollbar {
+    display: none;
 }

@@ -1,52 +1,7 @@
-// html elements gannwa...
+// HTML elements gannawa
 const userinput = document.getElementById("userInput");
 const sendBtn = document.getElementById("sendBtn");
 const chatArea = document.querySelector(".chat-area");
-const welcome = document.querySelector(".welcome");
-
-//send message...
-function sendMessage() {
-    let message = userinput.value.trim();
-
-    //check empty message...
-    if (message === "") {
-        return;
-    }
-
-    // remove welcome message...
-    if (welcome) {
-        welcome.remove();
-    }
-
-    //create user message...
-    let userMessage = document.createElement("div");
-
-    userMessage.classList.add("user-message");
-    userMessage.textContent = message;
-    chatArea.appendChild(userMessage);
-    chatArea.scrollTop = chatArea.scrollHeight;
-
-    //clear input...
-    userinput.value = "";
-
-}
-
-
-// Send Button Click karnwa...
-sendBtn.addEventListener("click", sendMessage);
-
-
-// Enter Key eken click wenwa...
-userinput.addEventListener("keydown", function (event) {
-
-    if (event.key === "Enter") {
-        sendMessage();
-    }
-
-});
-
-
-
 
 // Send message function
 async function sendMessage() {
@@ -58,12 +13,14 @@ async function sendMessage() {
         return;
     }
 
-    // Remove welcome message
+    // Welcome message remove
+    const welcome = document.querySelector(".welcome");
+
     if (welcome) {
         welcome.remove();
     }
 
-    // User message display
+    // User message
     let userMessage = document.createElement("div");
 
     userMessage.classList.add("user-message");
@@ -71,7 +28,7 @@ async function sendMessage() {
 
     chatArea.appendChild(userMessage);
 
-    // AI message container
+    // AI message
     let aiMessage = document.createElement("div");
 
     aiMessage.classList.add("ai-message");
@@ -89,13 +46,33 @@ async function sendMessage() {
 
         let reply = await getAIResponse(message);
 
-        aiMessage.textContent = reply;
+        // Markdown format
+        let formattedReply = marked.parse(reply);
+
+        // Clean HTML
+        aiMessage.innerHTML = DOMPurify.sanitize(formattedReply);
 
     } catch (error) {
 
         aiMessage.textContent = "Sorry! Something went wrong.";
 
+        console.error(error);
+
     }
 
     chatArea.scrollTop = chatArea.scrollHeight;
 }
+
+
+// Send button
+sendBtn.addEventListener("click", sendMessage);
+
+
+// Enter key
+userinput.addEventListener("keydown", function(event) {
+
+    if (event.key === "Enter") {
+        sendMessage();
+    }
+
+});
