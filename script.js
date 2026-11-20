@@ -24,6 +24,7 @@ function sendMessage(){
     userMessage.classList.add("user-message");
     userMessage.textContent = message;
     chatArea.appendChild(userMessage);
+    chatArea.scrollTop = chatArea.scrollHeight;
 
     //clear input...
     userinput.value = "";
