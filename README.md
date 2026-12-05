@@ -23,14 +23,14 @@ AI ChatBot is a web-based application designed to provide users with an interact
 
 ## 📸 Screenshots
 
-![ChatBot Interface](asset/img/chatbot.png)
+![ChatBot Interface](assest/img/Screenshot 2026-12-05 120553.png)
 
 ## ⚙️ Installation & Setup
 
 1. Clone the repository:
 
 
-git clone https://github.com/SandaliMaheshika/ChatBot.git
+ git clone https://github.com/SandaliMaheshika/ChatBot.git
 
 
 2. Open the project folder in Visual Studio Code.
