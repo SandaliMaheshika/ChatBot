@@ -23,7 +23,7 @@ AI ChatBot is a web-based application designed to provide users with an interact
 
 ## 📸 Screenshots
 
-![ChatBot Interface](assest/img/Screenshot 2026-12-05 120553.png)
+![ChatBot Interface](assest\img\Screenshot 2026-12-05 120553.png)
 
 ## ⚙️ Installation & Setup
 
