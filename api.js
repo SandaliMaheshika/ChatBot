@@ -1,5 +1,5 @@
 // Gemini API Key
-const API_KEY = "AQ.Ab8RN6KC1poE9ypUyV2GcOjz-QRRSGrJHvxJXV4AD4LLVLUmEQ";
+const API_KEY = "#";
 
 // Gemini API URL
 const API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent";
